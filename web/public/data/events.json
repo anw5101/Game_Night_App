@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-12T02:01:54.882420+00:00",
+    "last_updated": "2026-12-13T00:33:22.135856+00:00",
     "events": [
         {
             "id": "gwd-quizBlock-2648773390",
@@ -3119,19 +3119,6 @@
             },
             "day": "S",
             "time": "8:00 pm",
-            "url": "https://www.geekswhodrink.com/venues/1871870600"
-        },
-        {
-            "id": "gwd-quizBlock-1871870600",
-            "name": "Taylor Swift Quiz Vol. 1 at Thunderbird Lounge",
-            "type": "Trivia",
-            "venue": "Thunderbird Lounge",
-            "location": {
-                "lat": 33.4996617,
-                "lng": -112.0834389
-            },
-            "day": "F",
-            "time": "7:00 pm",
             "url": "https://www.geekswhodrink.com/venues/1871870600"
         },
         {
@@ -13007,8 +12994,8 @@
             "type": "Music Bingo",
             "venue": "Barrel & Bones - North Richland Hills",
             "location": {
-                "lat": 32.8549297,
-                "lng": -97.1871334
+                "lat": 32.8417744,
+                "lng": -97.2032671
             },
             "day": "Saturdays",
             "time": "1:00 PM",
@@ -13059,8 +13046,8 @@
             "type": "Trivia",
             "venue": "Stetson Helotes - Bandera Rd.",
             "location": {
-                "lat": 29.5598898,
-                "lng": -98.6774929
+                "lat": 29.5555768,
+                "lng": -98.6692046
             },
             "day": "Saturdays",
             "time": "12:30 PM",
@@ -13475,8 +13462,8 @@
             "type": "Trivia",
             "venue": "Flyway Brewing - North Little Rock",
             "location": {
-                "lat": 34.756753,
-                "lng": -92.2688406
+                "lat": 34.7567556,
+                "lng": -92.2690407
             },
             "day": "Mondays",
             "time": "7:00 PM",
@@ -13540,8 +13527,8 @@
             "type": "Trivia",
             "venue": "Huey\u2019s - Cordova",
             "location": {
-                "lat": 35.1737899,
-                "lng": -89.7927986
+                "lat": 35.1737879,
+                "lng": -89.7927981
             },
             "day": "Mondays",
             "time": "7:00 PM",
@@ -13605,8 +13592,8 @@
             "type": "Trivia",
             "venue": "Kozy Korner Grub & Pub - Port Orange",
             "location": {
-                "lat": 29.1068555,
-                "lng": -80.9732807
+                "lat": 29.1068526,
+                "lng": -80.9732775
             },
             "day": "Mondays",
             "time": "6:00 PM",
@@ -13709,8 +13696,8 @@
             "type": "Trivia",
             "venue": "Moe's Original BBQ - Downtown Mobile",
             "location": {
-                "lat": 30.6886988,
-                "lng": -88.0514502
+                "lat": 30.688822,
+                "lng": -88.051335
             },
             "day": "Mondays",
             "time": "7:00 PM",
@@ -13800,8 +13787,8 @@
             "type": "Trivia",
             "venue": "Pizzana - Downtown (W. Gray St)",
             "location": {
-                "lat": 29.753286,
-                "lng": -95.3804327
+                "lat": 29.7532298,
+                "lng": -95.3791021
             },
             "day": "Mondays",
             "time": "8:00 PM",
@@ -14021,8 +14008,8 @@
             "type": "Music Bingo",
             "venue": "The Brass Tap - Huntsville - Owens Cross Roads - Hampton Cove",
             "location": {
-                "lat": 34.5645508,
-                "lng": -86.4457838
+                "lat": 34.5669763,
+                "lng": -86.4471539
             },
             "day": "Mondays",
             "time": "6:30 PM",
@@ -14112,8 +14099,8 @@
             "type": "Music Bingo",
             "venue": "The Tavern at The St. Clair - Pell City",
             "location": {
-                "lat": 33.602918,
-                "lng": -86.2695569
+                "lat": 33.6031517,
+                "lng": -86.2821113
             },
             "day": "Mondays",
             "time": "6:00 PM",
@@ -14216,8 +14203,8 @@
             "type": "Trivia",
             "venue": "Waldo's Chicken & Beer - Pelham",
             "location": {
-                "lat": 33.305347,
-                "lng": -86.8063671
+                "lat": 33.3064024,
+                "lng": -86.8052957
             },
             "day": "Mondays",
             "time": "6:00 PM",
@@ -14255,8 +14242,8 @@
             "type": "Trivia",
             "venue": "Yee-Haw Brewery - Johnson City",
             "location": {
-                "lat": 36.314834,
-                "lng": -82.3533852
+                "lat": 36.3144835,
+                "lng": -82.3536373
             },
             "day": "Mondays",
             "time": "7:00 PM",
@@ -14281,8 +14268,8 @@
             "type": "Trivia",
             "venue": "3rd Planet Brewing Co. - Niceville",
             "location": {
-                "lat": 30.514507,
-                "lng": -86.458898
+                "lat": 30.5144497,
+                "lng": -86.4586311
             },
             "day": "Tuesdays",
             "time": "6:30 PM",
@@ -14307,8 +14294,8 @@
             "type": "Trivia",
             "venue": "A Little Shady - Kyle",
             "location": {
-                "lat": 30.0338181,
-                "lng": -97.8722771
+                "lat": 30.0157564,
+                "lng": -97.8667193
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14385,8 +14372,8 @@
             "type": "Trivia",
             "venue": "Angry Elephant - College Station",
             "location": {
-                "lat": 30.552966,
-                "lng": -96.2657819
+                "lat": 30.5523749,
+                "lng": -96.290157
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14424,8 +14411,8 @@
             "type": "Trivia",
             "venue": "BatBox - Dallas",
             "location": {
-                "lat": 32.9502734,
-                "lng": -96.8205833
+                "lat": 32.9518219,
+                "lng": -96.822022
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14476,8 +14463,8 @@
             "type": "Trivia",
             "venue": "Billy's Sports Grill - Birmingham - Liberty Park",
             "location": {
-                "lat": 33.4906869,
-                "lng": -86.7048826
+                "lat": 33.4912353,
+                "lng": -86.7041893
             },
             "day": "Tuesdays",
             "time": "6:30 PM",
@@ -14541,7 +14528,7 @@
             "type": "Trivia",
             "venue": "Brookhaven Pub - East Memphis",
             "location": {
-                "lat": 35.1124445,
+                "lat": 35.1124459,
                 "lng": -89.8906721
             },
             "day": "Tuesdays",
@@ -14658,7 +14645,7 @@
             "type": "Trivia",
             "venue": "Cedar City Brewing Co. - Lebanon",
             "location": {
-                "lat": 36.208301,
+                "lat": 36.2083,
                 "lng": -86.290888
             },
             "day": "Tuesdays",
@@ -14671,8 +14658,8 @@
             "type": "Trivia",
             "venue": "Cedar Creek Tavern - West Ashley",
             "location": {
-                "lat": 32.836514,
-                "lng": -80.047676
+                "lat": 32.8087575,
+                "lng": -80.0250744
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14880,7 +14867,7 @@
             "venue": "Downtown Den Tavern and Pizza - Beloit",
             "location": {
                 "lat": 42.4998461,
-                "lng": -89.0337504
+                "lng": -89.0337514
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14905,8 +14892,8 @@
             "type": "Trivia",
             "venue": "East End Grill - Winchester",
             "location": {
-                "lat": 35.04847,
-                "lng": -89.79746
+                "lat": 35.053687,
+                "lng": -90.0049254
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14918,8 +14905,8 @@
             "type": "Trivia",
             "venue": "Escape Brewing Company - Trinity",
             "location": {
-                "lat": 28.1788255,
-                "lng": -82.6574781
+                "lat": 28.1806575,
+                "lng": -82.6513761
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14944,8 +14931,8 @@
             "type": "Music Bingo",
             "venue": "Fairhope Brewing Co. - Mobile",
             "location": {
-                "lat": 30.691422,
-                "lng": -88.051638
+                "lat": 30.6915312,
+                "lng": -88.0513384
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -14957,8 +14944,8 @@
             "type": "Trivia",
             "venue": "Five Bucks Drinkery - Pinellas Park",
             "location": {
-                "lat": 27.8402517,
-                "lng": -82.7000821
+                "lat": 27.8393765,
+                "lng": -82.6998712
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15087,7 +15074,7 @@
             "type": "Trivia",
             "venue": "Gilley's - Park City",
             "location": {
-                "lat": 37.825173,
+                "lat": 37.825253,
                 "lng": -97.321833
             },
             "day": "Tuesdays",
@@ -15178,8 +15165,8 @@
             "type": "Music Bingo",
             "venue": "Gusano's Chicago Style Pizza - Texarkana",
             "location": {
-                "lat": 33.4621376,
-                "lng": -94.0922623
+                "lat": 33.4608291,
+                "lng": -94.0909864
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15256,7 +15243,7 @@
             "type": "Trivia",
             "venue": "Huey\u2019s - Midtown (Madison Ave)",
             "location": {
-                "lat": 35.13732,
+                "lat": 35.137319,
                 "lng": -89.997077
             },
             "day": "Tuesdays",
@@ -15373,8 +15360,8 @@
             "type": "Trivia",
             "venue": "Librandi's Bar and Grill - Brandon",
             "location": {
-                "lat": 27.9378538,
-                "lng": -82.3023631
+                "lat": 27.9376917,
+                "lng": -82.300975
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15425,8 +15412,8 @@
             "type": "Trivia",
             "venue": "Lucky Break Bar & Grill - Clanton",
             "location": {
-                "lat": 32.8153105,
-                "lng": -86.604554
+                "lat": 32.820209,
+                "lng": -86.6117202
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15464,8 +15451,8 @@
             "type": "Music Bingo",
             "venue": "Mak's Pub & Grill - Cypress",
             "location": {
-                "lat": 29.9703871,
-                "lng": -95.7018104
+                "lat": 29.9694686,
+                "lng": -95.7022631
             },
             "day": "Tuesdays",
             "time": "6:30 PM",
@@ -15503,8 +15490,8 @@
             "type": "Trivia",
             "venue": "McSorley's Beach Pub and Rooftop - Ft Lauderdale",
             "location": {
-                "lat": 26.1355454,
-                "lng": -80.1029979
+                "lat": 26.1355465,
+                "lng": -80.1029992
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15633,8 +15620,8 @@
             "type": "Trivia",
             "venue": "Newby's - Midtown - University of Memphis",
             "location": {
-                "lat": 35.1168292,
-                "lng": -89.9457842
+                "lat": 35.1168415,
+                "lng": -89.9457838
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15776,8 +15763,8 @@
             "type": "Music Bingo",
             "venue": "Pizza Ed - Hartselle",
             "location": {
-                "lat": 34.4427873,
-                "lng": -86.9371123
+                "lat": 34.4432794,
+                "lng": -86.9360699
             },
             "day": "Tuesdays",
             "time": "6:00 PM",
@@ -15802,8 +15789,8 @@
             "type": "Music Bingo",
             "venue": "Pizza Hoss - Powell",
             "location": {
-                "lat": 36.0152145,
-                "lng": -84.0426571
+                "lat": 36.0155201,
+                "lng": -84.0427689
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15815,8 +15802,8 @@
             "type": "Trivia",
             "venue": "Pizzana - Downtown (W. Gray St)",
             "location": {
-                "lat": 29.753286,
-                "lng": -95.3804327
+                "lat": 29.7532298,
+                "lng": -95.3791021
             },
             "day": "Tuesdays",
             "time": "8:00 PM",
@@ -15893,8 +15880,8 @@
             "type": "Trivia",
             "venue": "Rock N Roll Sushi - Mansfield",
             "location": {
-                "lat": 32.5655996,
-                "lng": -97.1277027
+                "lat": 32.5631221,
+                "lng": -97.1378604
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -15919,8 +15906,8 @@
             "type": "Trivia",
             "venue": "Rock N' Roll Sushi - Hendersonville",
             "location": {
-                "lat": 36.3206166,
-                "lng": -86.6021098
+                "lat": 36.3227347,
+                "lng": -86.6003709
             },
             "day": "Tuesdays",
             "time": "6:30 PM",
@@ -15932,8 +15919,8 @@
             "type": "Trivia",
             "venue": "Rock N' Roll Sushi - Saraland",
             "location": {
-                "lat": 30.8027724,
-                "lng": -88.1200884
+                "lat": 30.8025278,
+                "lng": -88.1201086
             },
             "day": "Tuesdays",
             "time": "6:30 PM",
@@ -16127,7 +16114,7 @@
             "type": "Trivia",
             "venue": "TailGate Brewery - East Nashville",
             "location": {
-                "lat": 36.1858125,
+                "lat": 36.1858145,
                 "lng": -86.747394
             },
             "day": "Tuesdays",
@@ -16192,8 +16179,8 @@
             "type": "Trivia",
             "venue": "The Bing Pizzeria - Alvin",
             "location": {
-                "lat": 29.4119632,
-                "lng": -95.2316584
+                "lat": 29.4174647,
+                "lng": -95.2289445
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -16205,8 +16192,8 @@
             "type": "Trivia",
             "venue": "The Brass Tap - Waterford Lakes/Orlando",
             "location": {
-                "lat": 28.4295522,
-                "lng": -81.238193
+                "lat": 28.4331544,
+                "lng": -81.2544921
             },
             "day": "Tuesdays",
             "time": "6:00 PM",
@@ -16244,8 +16231,8 @@
             "type": "Trivia",
             "venue": "The Fat Rabbit Pub - New Tampa",
             "location": {
-                "lat": 28.0985302,
-                "lng": -82.3995663
+                "lat": 28.0979301,
+                "lng": -82.3988041
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -16296,8 +16283,8 @@
             "type": "Music Bingo",
             "venue": "The Hub Stillwater - Stillwater",
             "location": {
-                "lat": 36.1240245,
-                "lng": -97.0514751
+                "lat": 36.1332959,
+                "lng": -97.0514935
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -16452,8 +16439,8 @@
             "type": "Trivia",
             "venue": "The Social on Depot Hill - Athens",
             "location": {
-                "lat": 35.4488478,
-                "lng": -84.5987784
+                "lat": 35.4488488,
+                "lng": -84.5987774
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -16556,8 +16543,8 @@
             "type": "Trivia",
             "venue": "True Texas BBQ (HEB) - Culebra",
             "location": {
-                "lat": 29.4468146,
-                "lng": -98.5410331
+                "lat": 29.4493286,
+                "lng": -98.568316
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -16686,8 +16673,8 @@
             "type": "Trivia",
             "venue": "True Texas BBQ (HEB) - Oltorf & S. Congress",
             "location": {
-                "lat": 30.2391632,
-                "lng": -97.7546463
+                "lat": 30.2387456,
+                "lng": -97.7546883
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
@@ -16725,8 +16712,8 @@
             "type": "Trivia",
             "venue": "Urban South Brewery - LGD",
             "location": {
-                "lat": 29.9296799,
-                "lng": -90.0666607
+                "lat": 29.9296609,
+                "lng": -90.0666427
             },
             "day": "Tuesdays",
             "time": "6:30 PM",
@@ -16738,8 +16725,8 @@
             "type": "Trivia",
             "venue": "Vine in the Village - Bulverde",
             "location": {
-                "lat": 29.7437497,
-                "lng": -98.4524714
+                "lat": 29.7446218,
+                "lng": -98.4548326
             },
             "day": "Tuesdays",
             "time": "6:00 PM",
@@ -16777,8 +16764,8 @@
             "type": "Trivia",
             "venue": "Waldo's Chicken & Beer - Cahaba Heights",
             "location": {
-                "lat": 33.456688,
-                "lng": -86.740091
+                "lat": 33.456609,
+                "lng": -86.737675
             },
             "day": "Tuesdays",
             "time": "6:30 PM",
@@ -16881,8 +16868,8 @@
             "type": "Trivia",
             "venue": "1776 Social - Brenham",
             "location": {
-                "lat": 30.1461378,
-                "lng": -96.3738837
+                "lat": 30.1455501,
+                "lng": -96.3719242
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -16972,8 +16959,8 @@
             "type": "Trivia",
             "venue": "Anthony's Italian Kitchen - Thornton Park",
             "location": {
-                "lat": 28.5245433,
-                "lng": -81.3681861
+                "lat": 28.546018,
+                "lng": -81.368506
             },
             "day": "Wednesdays",
             "time": "6:00 PM",
@@ -17141,8 +17128,8 @@
             "type": "Music Bingo",
             "venue": "Bosses Pizza - New Braunfels",
             "location": {
-                "lat": 29.7041842,
-                "lng": -98.0975273
+                "lat": 29.7249852,
+                "lng": -98.108593
             },
             "day": "Wednesdays",
             "time": "6:30 PM",
@@ -17154,8 +17141,8 @@
             "type": "Trivia",
             "venue": "Brewskis Pub & Grub North - Little Rock",
             "location": {
-                "lat": 34.7944454,
-                "lng": -92.2323679
+                "lat": 34.7943703,
+                "lng": -92.2322974
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -17219,8 +17206,8 @@
             "type": "Trivia",
             "venue": "Buffalo Wild Wings - Greenwood",
             "location": {
-                "lat": 39.6334755,
-                "lng": -86.0825956
+                "lat": 39.6334554,
+                "lng": -86.0825955
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -17505,8 +17492,8 @@
             "type": "Trivia",
             "venue": "Dog Haus Biergarten - Bandera Oaks",
             "location": {
-                "lat": 29.5506212,
-                "lng": -98.6632337
+                "lat": 29.5563144,
+                "lng": -98.6605626
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -17531,8 +17518,8 @@
             "type": "Trivia",
             "venue": "Double Dogs - Nashville - Hillsboro Village",
             "location": {
-                "lat": 36.1364687,
-                "lng": -86.8009962
+                "lat": 36.1364707,
+                "lng": -86.800996
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -17804,8 +17791,8 @@
             "type": "Music Bingo",
             "venue": "Holy Taco Cantina - Downtown Johnson City",
             "location": {
-                "lat": 36.3165923,
-                "lng": -82.352241
+                "lat": 36.3165674,
+                "lng": -82.3523033
             },
             "day": "Wednesdays",
             "time": "8:00 PM",
@@ -17830,8 +17817,8 @@
             "type": "Music Bingo",
             "venue": "Hooters - Westbank",
             "location": {
-                "lat": 29.8955067,
-                "lng": -90.0403878
+                "lat": 29.9050588,
+                "lng": -90.0530042
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -17843,8 +17830,8 @@
             "type": "Trivia",
             "venue": "Hoppin' - The Gulch",
             "location": {
-                "lat": 36.1518711,
-                "lng": -86.7806114
+                "lat": 36.151984,
+                "lng": -86.781642
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -18051,8 +18038,8 @@
             "type": "Trivia",
             "venue": "Loft 18 - Broussard",
             "location": {
-                "lat": 30.138522,
-                "lng": -91.9819432
+                "lat": 30.1401312,
+                "lng": -91.9847729
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -18142,8 +18129,8 @@
             "type": "Trivia",
             "venue": "Manci's Antique Club - Daphne",
             "location": {
-                "lat": 30.6031804,
-                "lng": -87.902832
+                "lat": 30.6032237,
+                "lng": -87.9028312
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -18194,8 +18181,8 @@
             "type": "Music Bingo",
             "venue": "Mellow Mushroom - Pike Road",
             "location": {
-                "lat": 32.346954,
-                "lng": -86.091917
+                "lat": 32.346953,
+                "lng": -86.092208
             },
             "day": "Wednesdays",
             "time": "6:30 PM",
@@ -18311,8 +18298,8 @@
             "type": "Trivia",
             "venue": "Mulligan's - Jackson",
             "location": {
-                "lat": 35.6857458,
-                "lng": -88.8631095
+                "lat": 35.6849359,
+                "lng": -88.8625891
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -18415,8 +18402,8 @@
             "type": "Trivia",
             "venue": "Oh Sherri Pub - Moody",
             "location": {
-                "lat": 33.588368,
-                "lng": -86.499553
+                "lat": 33.5879674,
+                "lng": -86.4996985
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -18532,7 +18519,7 @@
             "type": "Music Bingo",
             "venue": "Pearl Diver - East Nashville",
             "location": {
-                "lat": 36.1885129,
+                "lat": 36.1885109,
                 "lng": -86.746405
             },
             "day": "Wednesdays",
@@ -18610,8 +18597,8 @@
             "type": "Trivia",
             "venue": "Rookies Sports Pub & Grill - Wayne Township",
             "location": {
-                "lat": 39.779473,
-                "lng": -86.3094117
+                "lat": 39.7794789,
+                "lng": -86.309233
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -18740,7 +18727,7 @@
             "type": "Trivia",
             "venue": "Soulshine Pizza - South Franklin",
             "location": {
-                "lat": 35.8624343,
+                "lat": 35.8624315,
                 "lng": -86.8451305
             },
             "day": "Wednesdays",
@@ -18857,8 +18844,8 @@
             "type": "Trivia",
             "venue": "Tampa Tap Room - Carrollwood",
             "location": {
-                "lat": 27.9638371,
-                "lng": -82.5054484
+                "lat": 27.9976216,
+                "lng": -82.5051476
             },
             "day": "Wednesdays",
             "time": "7:30 PM",
@@ -18961,8 +18948,8 @@
             "type": "Trivia",
             "venue": "The Beer Hog - Pelham",
             "location": {
-                "lat": 33.3235196,
-                "lng": -86.7951455
+                "lat": 33.3249392,
+                "lng": -86.7938423
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -19000,8 +18987,8 @@
             "type": "Trivia",
             "venue": "The Boulevard Bar & Grille - Murfreesboro",
             "location": {
-                "lat": 35.8431139,
-                "lng": -86.3721768
+                "lat": 35.8431119,
+                "lng": -86.3721779
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -19013,8 +19000,8 @@
             "type": "Trivia",
             "venue": "The Brass Tap - Waterford Lakes/Orlando",
             "location": {
-                "lat": 28.4295522,
-                "lng": -81.238193
+                "lat": 28.4331544,
+                "lng": -81.2544921
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -19169,8 +19156,8 @@
             "type": "Trivia",
             "venue": "The Hope and Anchor English Pub - Loves Park",
             "location": {
-                "lat": 42.3041259,
-                "lng": -89.0578782
+                "lat": 42.3053274,
+                "lng": -89.0575363
             },
             "day": "Wednesdays",
             "time": "7:00 PM",
@@ -19364,8 +19351,8 @@
             "type": "Trivia",
             "venue": "The Spot Burgers & Beers - Hendersonville",
             "location": {
-                "lat": 36.3263103,
-                "lng": -86.5955578
+                "lat": 36.3261453,
+                "lng": -86.5959758
             },
             "day": "Wednesdays",
             "time": "6:00 PM",
@@ -19572,8 +19559,8 @@
             "type": "Music Bingo",
             "venue": "Vanbarry's Public House - Orlando - SODO",
             "location": {
-                "lat": 28.5350468,
-                "lng": -81.3771975
+                "lat": 28.5038743,
+                "lng": -81.3762772
             },
             "day": "Wednesdays",
             "time": "6:00 PM",
@@ -19715,8 +19702,8 @@
             "type": "Music Bingo",
             "venue": "3rd Planet Brewing Co. - Niceville",
             "location": {
-                "lat": 30.514507,
-                "lng": -86.458898
+                "lat": 30.5144497,
+                "lng": -86.4586311
             },
             "day": "Thursdays",
             "time": "6:30 PM",
@@ -19858,8 +19845,8 @@
             "type": "Trivia",
             "venue": "Bosses Pizza - New Braunfels",
             "location": {
-                "lat": 29.7041842,
-                "lng": -98.0975273
+                "lat": 29.7249852,
+                "lng": -98.108593
             },
             "day": "Thursdays",
             "time": "6:30 PM",
@@ -19988,7 +19975,7 @@
             "type": "Trivia",
             "venue": "Cedar City Brewing Co. - Lebanon",
             "location": {
-                "lat": 36.208301,
+                "lat": 36.2083,
                 "lng": -86.290888
             },
             "day": "Thursdays",
@@ -20066,8 +20053,8 @@
             "type": "Music Bingo",
             "venue": "Coach's Bar & Grill - West Point",
             "location": {
-                "lat": 32.8774679,
-                "lng": -85.183931
+                "lat": 32.8773991,
+                "lng": -85.1837528
             },
             "day": "Thursdays",
             "time": "6:30 PM",
@@ -20274,8 +20261,8 @@
             "type": "Trivia",
             "venue": "Grumpy's Italian Grill - Cullman",
             "location": {
-                "lat": 34.1718869,
-                "lng": -86.8448171
+                "lat": 34.0108193,
+                "lng": -86.7519976
             },
             "day": "Thursdays",
             "time": "6:30 PM",
@@ -20352,8 +20339,8 @@
             "type": "Trivia",
             "venue": "Holy Taco Cantina - Downtown Johnson City",
             "location": {
-                "lat": 36.3165923,
-                "lng": -82.352241
+                "lat": 36.3165674,
+                "lng": -82.3523033
             },
             "day": "Thursdays",
             "time": "8:00 PM",
@@ -20378,8 +20365,8 @@
             "type": "Trivia",
             "venue": "Impellizzeri's Pizza - Louisville (Holiday Manor)",
             "location": {
-                "lat": 38.3144777,
-                "lng": -85.5637709
+                "lat": 38.2823872,
+                "lng": -85.6305776
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -20391,8 +20378,8 @@
             "type": "Trivia",
             "venue": "Impellizzeri\u2019s Pizza - Middletown",
             "location": {
-                "lat": 38.1966957,
-                "lng": -85.5478443
+                "lat": 38.2011031,
+                "lng": -85.5379884
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -20430,8 +20417,8 @@
             "type": "Music Bingo",
             "venue": "Librandi's Bar and Grill - Brandon",
             "location": {
-                "lat": 27.9378538,
-                "lng": -82.3023631
+                "lat": 27.9376917,
+                "lng": -82.300975
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -20586,8 +20573,8 @@
             "type": "Trivia",
             "venue": "Mellow Mushroom - Montgomery - Pike Road",
             "location": {
-                "lat": 32.346954,
-                "lng": -86.091917
+                "lat": 32.346953,
+                "lng": -86.092208
             },
             "day": "Thursdays",
             "time": "6:30 PM",
@@ -20664,8 +20651,8 @@
             "type": "Trivia",
             "venue": "NOBO Brewing Company - Boynton Beach",
             "location": {
-                "lat": 26.55474,
-                "lng": -80.07154
+                "lat": 26.554739,
+                "lng": -80.071538
             },
             "day": "Thursdays",
             "time": "7:30 PM",
@@ -20755,7 +20742,7 @@
             "type": "Trivia",
             "venue": "Pearl Diver - East Nashville",
             "location": {
-                "lat": 36.1885129,
+                "lat": 36.1885109,
                 "lng": -86.746405
             },
             "day": "Thursdays",
@@ -20846,8 +20833,8 @@
             "type": "Music Bingo",
             "venue": "Portland Pizza and Pub - Portland",
             "location": {
-                "lat": 36.6019821,
-                "lng": -86.535327
+                "lat": 36.5977107,
+                "lng": -86.5313552
             },
             "day": "Thursdays",
             "time": "6:30 PM",
@@ -20963,8 +20950,8 @@
             "type": "Trivia",
             "venue": "Sand Trap at 12 Stones - Goodlettsville",
             "location": {
-                "lat": 36.3297125,
-                "lng": -86.6777791
+                "lat": 36.3292665,
+                "lng": -86.6809634
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -21158,8 +21145,8 @@
             "type": "Trivia",
             "venue": "Tarpon River Brewing - Fort Lauderdale",
             "location": {
-                "lat": 26.1146199,
-                "lng": -80.1459546
+                "lat": 26.1146209,
+                "lng": -80.1459556
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -21184,8 +21171,8 @@
             "type": "Music Bingo",
             "venue": "The Brass Tap - Waterford Lakes/Orlando",
             "location": {
-                "lat": 28.4295522,
-                "lng": -81.238193
+                "lat": 28.4331544,
+                "lng": -81.2544921
             },
             "day": "Thursdays",
             "time": "6:00 PM",
@@ -21314,8 +21301,8 @@
             "type": "Trivia",
             "venue": "The Pirate Tavern (EVape Tavern) - N. Central Ave",
             "location": {
-                "lat": 36.017828,
-                "lng": -83.9824309
+                "lat": 36.0162925,
+                "lng": -83.9814189
             },
             "day": "Thursdays",
             "time": "7:30 PM",
@@ -21379,8 +21366,8 @@
             "type": "Music Bingo",
             "venue": "Toll Road Brewing Company - Ocoee",
             "location": {
-                "lat": 28.569573,
-                "lng": -81.54689
+                "lat": 28.569579,
+                "lng": -81.545466
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -21431,8 +21418,8 @@
             "type": "Music Bingo",
             "venue": "True Texas BBQ (HEB) - Kyle",
             "location": {
-                "lat": 30.0167558,
-                "lng": -97.8628635
+                "lat": 30.0163238,
+                "lng": -97.8615352
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -21509,8 +21496,8 @@
             "type": "Trivia",
             "venue": "Uno Pizzeria & Grill - Southport",
             "location": {
-                "lat": 39.6651639,
-                "lng": -86.1130051
+                "lat": 39.6649767,
+                "lng": -86.120338
             },
             "day": "Thursdays",
             "time": "7:00 PM",
@@ -21548,8 +21535,8 @@
             "type": "Trivia",
             "venue": "Water Street Grille - Yorktown",
             "location": {
-                "lat": 37.2391851,
-                "lng": -76.5089749
+                "lat": 37.2390145,
+                "lng": -76.5090523
             },
             "day": "Thursdays",
             "time": "6:00 PM",
@@ -21600,7 +21587,7 @@
             "type": "Trivia",
             "venue": "Young Ave Deli - Midtown",
             "location": {
-                "lat": 35.1195508,
+                "lat": 35.1195527,
                 "lng": -89.9919248
             },
             "day": "Thursdays",
@@ -21626,8 +21613,8 @@
             "type": "Music Bingo",
             "venue": "731 Sports Bar & Grill - Jackson",
             "location": {
-                "lat": 35.6689323,
-                "lng": -88.8395982
+                "lat": 35.6697343,
+                "lng": -88.8558369
             },
             "day": "Fridays",
             "time": "9:00 PM",
@@ -21639,8 +21626,8 @@
             "type": "Trivia",
             "venue": "Amigo Mexican Restaurant - Hixson",
             "location": {
-                "lat": 35.1405398,
-                "lng": -85.2452187
+                "lat": 35.1404092,
+                "lng": -85.2467064
             },
             "day": "Fridays",
             "time": "8:30 PM",
@@ -21730,8 +21717,8 @@
             "type": "Music Bingo",
             "venue": "German Coast Beer Co - Luling",
             "location": {
-                "lat": 29.940153,
-                "lng": -90.381773
+                "lat": 29.941574,
+                "lng": -90.385094
             },
             "day": "Fridays",
             "time": "6:30 PM",
@@ -21847,8 +21834,8 @@
             "type": "Music Bingo",
             "venue": "RedZone Sports Grill - Glendale",
             "location": {
-                "lat": 33.6532079,
-                "lng": -112.2338507
+                "lat": 33.6541573,
+                "lng": -112.2339088
             },
             "day": "Fridays",
             "time": "7:00 PM",
@@ -21886,8 +21873,8 @@
             "type": "Music Bingo",
             "venue": "Rocket City Dog Bar - Huntsville",
             "location": {
-                "lat": 34.7305418,
-                "lng": -86.587938
+                "lat": 34.726953,
+                "lng": -86.5947264
             },
             "day": "Fridays",
             "time": "6:00 PM",
@@ -21951,8 +21938,8 @@
             "type": "Music Bingo",
             "venue": "The Shrimp Basket - Pensacola - Davis Hwy",
             "location": {
-                "lat": 30.491523,
-                "lng": -87.223618
+                "lat": 30.4915038,
+                "lng": -87.2234265
             },
             "day": "Fridays",
             "time": "6:00 PM",
@@ -21964,7 +21951,7 @@
             "type": "Music Bingo",
             "venue": "The Star Spangled Brewing Co.  (Main Brewery) - Clarksville",
             "location": {
-                "lat": 36.534885,
+                "lat": 36.534884,
                 "lng": -87.365669
             },
             "day": "Fridays",
@@ -22081,8 +22068,8 @@
             "type": "Trivia",
             "venue": "Goodfellas Social Club - Helena",
             "location": {
-                "lat": 33.2947211,
-                "lng": -86.8437028
+                "lat": 33.2960618,
+                "lng": -86.8437046
             },
             "day": "Mondays",
             "time": "6:30 PM",
@@ -22302,8 +22289,8 @@
             "type": "Trivia",
             "venue": "German Coast Beer Co - Luling",
             "location": {
-                "lat": 29.940153,
-                "lng": -90.381773
+                "lat": 29.941574,
+                "lng": -90.385094
             },
             "day": "Fridays",
             "time": "6:30 PM",
@@ -22363,19 +22350,6 @@
         },
         {
             "id": "singo-720",
-            "name": "Pub Poll at Greenbrier Country Club - Chesapeake",
-            "type": "Trivia",
-            "venue": "Greenbrier Country Club - Chesapeake",
-            "location": {
-                "lat": 36.7667391,
-                "lng": -76.2154055
-            },
-            "day": "Tuesdays",
-            "time": "6:00 PM",
-            "url": "https://challengeentertainment.com/show/greenbrier-country-club-chesapeake-pub-poll/"
-        },
-        {
-            "id": "singo-721",
             "name": "Music Match at Lakefront Brewery - Milwaukee",
             "type": "Trivia",
             "venue": "Lakefront Brewery - Milwaukee",
@@ -22388,20 +22362,20 @@
             "url": "https://challengeentertainment.com/show/lakefront-brewery-milwaukee-music-match/"
         },
         {
-            "id": "singo-722",
+            "id": "singo-721",
             "name": "Themed Trivia at The Beer Hog - Pelham",
             "type": "Trivia",
             "venue": "The Beer Hog - Pelham",
             "location": {
-                "lat": 33.3235196,
-                "lng": -86.7951455
+                "lat": 33.3249392,
+                "lng": -86.7938423
             },
             "day": "Tuesdays",
             "time": "7:00 PM",
             "url": "https://challengeentertainment.com/show/the-beer-hog-pelham-live-trivia-themed/"
         },
         {
-            "id": "singo-723",
+            "id": "singo-722",
             "name": "Live Trivia at Bama Dining - Social Bites - Tuscaloosa",
             "type": "Trivia",
             "venue": "Bama Dining - Social Bites - Tuscaloosa",
@@ -22414,7 +22388,7 @@
             "url": "https://challengeentertainment.com/show/bama-dining-social-bites-tuscaloosa-live-trivia/"
         },
         {
-            "id": "singo-724",
+            "id": "singo-723",
             "name": "Singo at Beef 'O' Brady's - Tuscaloosa",
             "type": "Music Bingo",
             "venue": "Beef 'O' Brady's - Tuscaloosa",
@@ -22427,7 +22401,7 @@
             "url": "https://challengeentertainment.com/show/beef-o-bradys-tuscaloosa-singo/"
         },
         {
-            "id": "singo-725",
+            "id": "singo-724",
             "name": "Singo at Bunnyman Brewing - Lorton, VA",
             "type": "Music Bingo",
             "venue": "Bunnyman Brewing - Lorton, VA",
@@ -22440,7 +22414,7 @@
             "url": "https://challengeentertainment.com/show/bunnyman-brewing-lorton-va-singo/"
         },
         {
-            "id": "singo-726",
+            "id": "singo-725",
             "name": "Themed Trivia at Ducky's Pizza & Tavern - Houston",
             "type": "Trivia",
             "venue": "Ducky's Pizza & Tavern - Houston",
@@ -22451,6 +22425,19 @@
             "day": "Wednesdays",
             "time": "6:30 PM",
             "url": "https://challengeentertainment.com/show/duckys-pizza-tavern-houston-live-trivia-themed/"
+        },
+        {
+            "id": "singo-726",
+            "name": "Live Trivia at Beef 'O' Brady's - Tuscaloosa",
+            "type": "Trivia",
+            "venue": "Beef 'O' Brady's - Tuscaloosa",
+            "location": {
+                "lat": 33.1741502,
+                "lng": -87.524836
+            },
+            "day": "Thursdays",
+            "time": "7:00 PM",
+            "url": "https://challengeentertainment.com/show/beef-o-bradys-tuscaloosa-live-trivia/"
         },
         {
             "id": "singo-727",
@@ -22467,16 +22454,16 @@
         },
         {
             "id": "singo-728",
-            "name": "Singo at Riverchase Country Club - Hoover",
-            "type": "Music Bingo",
-            "venue": "Riverchase Country Club - Hoover",
+            "name": "Live Trivia at Tapatio Springs Hill Country Resort - San Antonio",
+            "type": "Trivia",
+            "venue": "Tapatio Springs Hill Country Resort - San Antonio",
             "location": {
-                "lat": 33.3433766,
-                "lng": -86.8270335
+                "lat": 29.7757084,
+                "lng": -98.8081024
             },
             "day": "Thursdays",
             "time": "6:30 PM",
-            "url": "https://challengeentertainment.com/show/riverchase-country-club-hoover-singo/"
+            "url": "https://challengeentertainment.com/show/tapatio-springs-hill-country-resort-san-antonio-live-trivia-non-ntl/"
         },
         {
             "id": "singo-729",
@@ -22523,8 +22510,8 @@
             "type": "Music Bingo",
             "venue": "Middle Ground Brewing Company - Murfreesboro",
             "location": {
-                "lat": 35.8452863,
-                "lng": -86.4443418
+                "lat": 35.8450657,
+                "lng": -86.4486697
             },
             "day": "Wednesdays",
             "time": "6:30 PM",
@@ -22536,8 +22523,8 @@
             "type": "Trivia",
             "venue": "Westminster at Lake Ridge - Lake Ridge, VA",
             "location": {
-                "lat": 38.6850694,
-                "lng": -77.2745456
+                "lat": 38.6875958,
+                "lng": -77.2743884
             },
             "day": "Wednesdays",
             "time": "6:30 PM",
@@ -22545,19 +22532,6 @@
         },
         {
             "id": "singo-734",
-            "name": "Live Trivia at Beef 'O' Brady's - Tuscaloosa",
-            "type": "Trivia",
-            "venue": "Beef 'O' Brady's - Tuscaloosa",
-            "location": {
-                "lat": 33.1741502,
-                "lng": -87.524836
-            },
-            "day": "Thursdays",
-            "time": "7:00 PM",
-            "url": "https://challengeentertainment.com/show/beef-o-bradys-tuscaloosa-live-trivia/"
-        },
-        {
-            "id": "singo-735",
             "name": "Live Trivia at Canal Park Brewing Company - Duluth",
             "type": "Trivia",
             "venue": "Canal Park Brewing Company - Duluth",
@@ -22570,7 +22544,7 @@
             "url": "https://challengeentertainment.com/show/canal-park-brewing-company-duluth-live-trivia/"
         },
         {
-            "id": "singo-736",
+            "id": "singo-735",
             "name": "Live Trivia at Riverchase Country Club - Hoover",
             "type": "Trivia",
             "venue": "Riverchase Country Club - Hoover",
@@ -22583,20 +22557,20 @@
             "url": "https://challengeentertainment.com/show/riverchase-country-club-hoover-live-trivia/"
         },
         {
-            "id": "singo-737",
+            "id": "singo-736",
             "name": "Game Night at Windyke Country Club - Memphis",
             "type": "Trivia",
             "venue": "Windyke Country Club - Memphis",
             "location": {
-                "lat": 35.0480649,
-                "lng": -89.7749088
+                "lat": 35.0480669,
+                "lng": -89.7749091
             },
             "day": "Thursdays",
             "time": "6:30 PM",
             "url": "https://challengeentertainment.com/show/windyke-country-club-memphis-game-night/"
         },
         {
-            "id": "singo-738",
+            "id": "singo-737",
             "name": "Singo at World of Beer - Cypress (Towne Lake)",
             "type": "Music Bingo",
             "venue": "World of Beer - Cypress (Towne Lake)",
@@ -22609,30 +22583,43 @@
             "url": "https://challengeentertainment.com/show/world-of-beer-cypress-towne-lake-singo/"
         },
         {
-            "id": "singo-739",
+            "id": "singo-738",
             "name": "Live Trivia at The Governors Club - Brentwood",
             "type": "Trivia",
             "venue": "The Governors Club - Brentwood",
             "location": {
-                "lat": 35.9834529,
-                "lng": -86.7210415
+                "lat": 35.984749,
+                "lng": -86.7255242
             },
             "day": "Thursdays",
             "time": "6:00 PM",
             "url": "https://challengeentertainment.com/show/the-governors-club-brentwood-live-trivia/"
         },
         {
-            "id": "singo-740",
-            "name": "Live Trivia at Tapatio Springs Hill Country Resort - San Antonio",
+            "id": "singo-739",
+            "name": "Pub Poll at Greenbrier Country Club - Chesapeake",
             "type": "Trivia",
-            "venue": "Tapatio Springs Hill Country Resort - San Antonio",
+            "venue": "Greenbrier Country Club - Chesapeake",
             "location": {
-                "lat": 29.7757084,
-                "lng": -98.8081024
+                "lat": 36.7667391,
+                "lng": -76.2154055
+            },
+            "day": "Tuesdays",
+            "time": "6:00 PM",
+            "url": "https://challengeentertainment.com/show/greenbrier-country-club-chesapeake-pub-poll/"
+        },
+        {
+            "id": "singo-740",
+            "name": "Singo at Riverchase Country Club - Hoover",
+            "type": "Music Bingo",
+            "venue": "Riverchase Country Club - Hoover",
+            "location": {
+                "lat": 33.3433766,
+                "lng": -86.8270335
             },
             "day": "Thursdays",
             "time": "6:30 PM",
-            "url": "https://challengeentertainment.com/show/tapatio-springs-hill-country-resort-san-antonio-live-trivia-non-ntl/"
+            "url": "https://challengeentertainment.com/show/riverchase-country-club-hoover-singo/"
         },
         {
             "id": "singo-741",
